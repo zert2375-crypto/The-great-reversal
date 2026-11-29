@@ -1,0 +1,32 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Navy (legacy): ITA — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+units = {
+	fleet = {
+		name = "Реджиа Марина"
+		naval_base = 11584
+		task_force = {
+			name = "Линейная эскадра"
+			location = 11584
+				ship = { name = "Кайо Дуилио" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ITA version_name = "Кайо Дуилио" } } }
+				ship = { name = "Джулио Чезаре" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = ITA version_name = "Джулио Чезаре" } } }
+		}
+		task_force = {
+			name = "Эскадра эсминцев"
+			location = 11584
+				ship = { name = "Андреа Дориа" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA version_name = "Аудаче" } } }
+				ship = { name = "Кайо Марио" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA version_name = "Аудаче" } } }
+				ship = { name = "Витторио Альфиери" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA version_name = "Аудаче" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 11584
+				ship = { name = "Тодаро" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA version_name = "Тодаро" } } }
+				ship = { name = "Примо Лонгобардо" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA version_name = "Тодаро" } } }
+				ship = { name = "Шире" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA version_name = "Тодаро" } } }
+		}
+	}
+}

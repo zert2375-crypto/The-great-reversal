@@ -1,0 +1,32 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Navy (legacy): FRA — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+units = {
+	fleet = {
+		name = "Средиземноморский флот"
+		naval_base = 911
+		task_force = {
+			name = "Авианосная группа"
+			location = 911
+				ship = { name = "Шарль де Голль" definition = carrier equipment = { carrier_1 = { amount = 1 owner = FRA version_name = "Шарль де Голль" } } }
+				ship = { name = "Жанна д’Арк" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = FRA version_name = "Жанна д’Арк" } } }
+		}
+		task_force = {
+			name = "Эскадра эсминцев"
+			location = 911
+				ship = { name = "Форбен" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA version_name = "Форбен" } } }
+				ship = { name = "Шевалье Поль" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA version_name = "Форбен" } } }
+				ship = { name = "Кассар" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA version_name = "Форбен" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 911
+				ship = { name = "Рюби" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA version_name = "Рюби" } } }
+				ship = { name = "Саффрен" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA version_name = "Рюби" } } }
+				ship = { name = "Казабьянка" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA version_name = "Рюби" } } }
+		}
+	}
+}

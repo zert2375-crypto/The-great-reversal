@@ -1,0 +1,31 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Navy: SAG — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+units = {
+	fleet = {
+		name = "Флот САГ"
+		naval_base = 12703
+		task_force = {
+			name = "Карибская эскадра"
+			location = 12703
+				ship = { name = "Боливар" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SAG version_name = "Боливар" } } }
+				ship = { name = "Сукре" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SAG version_name = "Боливар" } } }
+		}
+		task_force = {
+			name = "Эскадра эсминцев"
+			location = 12703
+				ship = { name = "Колумбия" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SAG version_name = "Паэс" } } }
+				ship = { name = "Эквадор" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SAG version_name = "Паэс" } } }
+				ship = { name = "Венесуэла" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SAG version_name = "Паэс" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 12703
+				ship = { name = "Гайана" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SAG version_name = "Тип 209" } } }
+				ship = { name = "Ориноко" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SAG version_name = "Тип 209" } } }
+		}
+	}
+}

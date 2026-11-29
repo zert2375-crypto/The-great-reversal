@@ -1,0 +1,34 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Air Force: ENG — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+air_wings = {
+	126 = {
+		fighter_equipment_1 = {
+			owner = "ENG"
+			amount = 100
+			version_name = "Typhoon"
+		}
+		CAS_equipment_1 = {
+			owner = "ENG"
+			amount = 50
+			version_name = "Tornado GR4"
+		}
+	}
+	125 = {
+		fighter_equipment_1 = {
+			owner = "ENG"
+			amount = 50
+			version_name = "Tornado F3"
+		}
+	}
+	127 = {
+		transport_plane_equipment_1 = {
+			owner = "ENG"
+			amount = 25
+			version_name = "C-130J"
+		}
+	}
+}

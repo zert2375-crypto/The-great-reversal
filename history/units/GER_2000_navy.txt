@@ -1,0 +1,35 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Navy: GER — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+units = {
+	fleet = {
+		name = "Флот Северного моря"
+		naval_base = 241
+		task_force = {
+			name = "1-я эскадра эсминцев"
+			location = 241
+				ship = { name = "Лютьенс" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = GER version_name = "Type 103B" } } }
+				ship = { name = "Мёльдерс" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = GER version_name = "Type 103B" } } }
+				ship = { name = "Роммель" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = GER version_name = "Type 103B" } } }
+				ship = { name = "Херрманн" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = GER version_name = "Type 103B" } } }
+		}
+		task_force = {
+			name = "Фрегаты Бранденбург"
+			location = 241
+				ship = { name = "Бранденбург" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = GER version_name = "Brandenburg" } } }
+				ship = { name = "Шлезвиг-Гольштейн" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = GER version_name = "Brandenburg" } } }
+				ship = { name = "Бавария" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = GER version_name = "Brandenburg" } } }
+		}
+		task_force = {
+			name = "Подводная флотилия"
+			location = 241
+				ship = { name = "U-31" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = GER version_name = "Type 212" } } }
+				ship = { name = "U-32" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = GER version_name = "Type 212" } } }
+				ship = { name = "U-33" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = GER version_name = "Type 212" } } }
+				ship = { name = "U-34" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = GER version_name = "Type 212" } } }
+		}
+	}
+}

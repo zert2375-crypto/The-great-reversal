@@ -7,6 +7,24 @@ capital = 278
 
 set_oob = "ARG_2000_start"
 
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_naval_oob = "ARG_2000_navy"
+}
+if = {
+	limit = { NOT = { has_dlc = "Man the Guns" } }
+	set_naval_oob = "ARG_2000_navy_legacy"
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "ARG_2000_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "ARG_2000_air"
+}
+
+
 set_research_slots = 4
 set_stability = 0.34
 set_war_support = 0.42

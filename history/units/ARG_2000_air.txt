@@ -1,0 +1,25 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Air Force: ARG — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+air_wings = {
+	278 = {
+		fighter_equipment_1 = {
+			owner = "ARG"
+			amount = 80
+			version_name = "IA-63 Pampa"
+		}
+		CAS_equipment_1 = {
+			owner = "ARG"
+			amount = 40
+			version_name = "A-4AR"
+		}
+		transport_plane_equipment_1 = {
+			owner = "ARG"
+			amount = 20
+			version_name = "C-130H"
+		}
+	}
+}

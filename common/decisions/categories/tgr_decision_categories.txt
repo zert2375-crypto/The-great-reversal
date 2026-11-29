@@ -1,0 +1,93 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Decision Categories
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+tgr_sov_decisions = {
+	icon = generic_political_rally
+	priority = 100
+	allowed = {
+		original_tag = SOV
+	}
+	visible = {
+		always = yes
+	}
+}
+
+tgr_arg_decisions = {
+	icon = generic_civil_support
+	priority = 100
+	allowed = {
+		original_tag = ARG
+	}
+	visible = {
+		always = yes
+	}
+}
+
+tgr_ger_decisions = {
+	icon = generic_industry
+	priority = 100
+	allowed = {
+		original_tag = GER
+	}
+	visible = {
+		always = yes
+	}
+}
+
+tgr_ita_decisions = {
+	icon = generic_civil_support
+	priority = 100
+	allowed = {
+		original_tag = ITA
+	}
+	visible = {
+		always = yes
+	}
+}
+
+tgr_eng_decisions = {
+	icon = military_operation
+	priority = 100
+	allowed = {
+		original_tag = ENG
+	}
+	visible = {
+		always = yes
+	}
+}
+
+tgr_fra_decisions = {
+	icon = generic_industry
+	priority = 100
+	allowed = {
+		original_tag = FRA
+	}
+	visible = {
+		always = yes
+	}
+}
+
+tgr_jap_decisions = {
+	icon = generic_army_support
+	priority = 100
+	allowed = {
+		original_tag = JAP
+	}
+	visible = {
+		always = yes
+	}
+}
+
+tgr_sag_decisions = {
+	icon = generic_industry
+	priority = 100
+	allowed = {
+		original_tag = SAG
+	}
+	visible = {
+		always = yes
+	}
+}

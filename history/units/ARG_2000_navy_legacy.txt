@@ -1,0 +1,31 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Navy (legacy): ARG — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+units = {
+	fleet = {
+		name = "Аргенский флот"
+		naval_base = 12364
+		task_force = {
+			name = "Ударная группа"
+			location = 12364
+				ship = { name = "Май 25" definition = carrier equipment = { carrier_1 = { amount = 1 owner = ARG version_name = "Май 25" } } }
+				ship = { name = "Генерал Бельграно" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ARG version_name = "Бельграно" } } }
+		}
+		task_force = {
+			name = "Эскадра эсминцев"
+			location = 12364
+				ship = { name = "Сан-Мартин" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ARG version_name = "Эспора" } } }
+				ship = { name = "Сан-Луис" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ARG version_name = "Эспора" } } }
+				ship = { name = "Санта-Крус" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ARG version_name = "Эспора" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 12364
+				ship = { name = "Сальта" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ARG version_name = "Тип 209" } } }
+				ship = { name = "Сан-Хуан" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ARG version_name = "Тип 209" } } }
+		}
+	}
+}

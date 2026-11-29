@@ -1,0 +1,34 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Air Force: JAP — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+air_wings = {
+	282 = {
+		fighter_equipment_1 = {
+			owner = "JAP"
+			amount = 120
+			version_name = "F-15J"
+		}
+		nav_bomber_equipment_1 = {
+			owner = "JAP"
+			amount = 60
+			version_name = "F-2"
+		}
+	}
+	524 = {
+		fighter_equipment_1 = {
+			owner = "JAP"
+			amount = 60
+			version_name = "F-4EJ"
+		}
+	}
+	745 = {
+		transport_plane_equipment_1 = {
+			owner = "JAP"
+			amount = 20
+			version_name = "C-130H"
+		}
+	}
+}

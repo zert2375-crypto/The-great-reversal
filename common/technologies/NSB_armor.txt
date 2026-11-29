@@ -1,4 +1,4 @@
-technologies = {
+﻿technologies = {
 
 
 	@1918 = 0
@@ -163,6 +163,15 @@ technologies = {
 			light_tank_destroyer_chassis_1
 			light_tank_artillery_chassis_1
 			light_tank_aa_chassis_1
+		
+			TGR_ARG_light
+			TGR_SOV_light
+			TGR_JAP_light
+			TGR_SAG_light
+			TGR_FRA_light
+			TGR_ENG_light
+			TGR_GER_light
+			TGR_ITA_light
 		}
 		enable_subunits = {
 			light_armor
@@ -560,6 +569,15 @@ technologies = {
 			medium_tank_destroyer_chassis_1
 			medium_tank_artillery_chassis_1
 			medium_tank_aa_chassis_1
+			# === The Great Reversal: национальные средние танки ===
+			TGR_ARG_mbt
+			TGR_SOV_mbt
+			TGR_JAP_mbt
+			TGR_SAG_mbt
+			TGR_FRA_mbt
+			TGR_ENG_mbt
+			TGR_GER_mbt
+			TGR_ITA_mbt
 		}
 
 		enable_subunits = {
@@ -975,6 +993,15 @@ technologies = {
 			modern_tank_destroyer_chassis_1
 			modern_tank_artillery_chassis_1
 			modern_tank_aa_chassis_1
+		
+			TGR_ARG_modern
+			TGR_SOV_modern
+			TGR_JAP_modern
+			TGR_SAG_modern
+			TGR_FRA_modern
+			TGR_ENG_modern
+			TGR_GER_modern
+			TGR_ITA_modern
 		}
 		enable_subunits = {
 			modern_armor
@@ -1031,6 +1058,15 @@ technologies = {
 			heavy_tank_destroyer_chassis_1
 			heavy_tank_artillery_chassis_1
 			heavy_tank_aa_chassis_1
+		
+			TGR_ARG_heavy
+			TGR_SOV_heavy
+			TGR_JAP_heavy
+			TGR_SAG_heavy
+			TGR_FRA_heavy
+			TGR_ENG_heavy
+			TGR_GER_heavy
+			TGR_ITA_heavy
 		}
 
 		enable_subunits = {

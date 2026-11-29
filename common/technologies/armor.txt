@@ -1,4 +1,4 @@
-technologies = {
+﻿technologies = {
 	### GERMAN TANK NAMES IN COMMENTS SO YOU CAN FIND STUFF MORE EASILY
 	gwtank = { #Leichttraktor
 
@@ -91,6 +91,15 @@ technologies = {
 
 		enable_equipments = {
 			light_tank_equipment_1
+		
+			TGR_ARG_light_legacy
+			TGR_SOV_light_legacy
+			TGR_JAP_light_legacy
+			TGR_SAG_light_legacy
+			TGR_FRA_light_legacy
+			TGR_ENG_light_legacy
+			TGR_GER_light_legacy
+			TGR_ITA_light_legacy
 		}
 		enable_subunits = {
 			light_armor
@@ -752,6 +761,15 @@ technologies = {
 
 		enable_equipments = {
 			medium_tank_equipment_1
+			# === The Great Reversal: национальные средние танки (legacy, без NSB) ===
+			TGR_ARG_mbt_legacy
+			TGR_SOV_mbt_legacy
+			TGR_JAP_mbt_legacy
+			TGR_SAG_mbt_legacy
+			TGR_FRA_mbt_legacy
+			TGR_ENG_mbt_legacy
+			TGR_GER_mbt_legacy
+			TGR_ITA_mbt_legacy
 		}
 
 		enable_subunits = {
@@ -1423,6 +1441,15 @@ technologies = {
 
 		enable_equipments = {
 			modern_tank_equipment_1
+		
+			TGR_ARG_modern_legacy
+			TGR_SOV_modern_legacy
+			TGR_JAP_modern_legacy
+			TGR_SAG_modern_legacy
+			TGR_FRA_modern_legacy
+			TGR_ENG_modern_legacy
+			TGR_GER_modern_legacy
+			TGR_ITA_modern_legacy
 		}
 		enable_subunits = {
 			modern_armor
@@ -1582,6 +1609,15 @@ technologies = {
 
 		enable_equipments = {
 			heavy_tank_equipment_1
+		
+			TGR_ARG_heavy_legacy
+			TGR_SOV_heavy_legacy
+			TGR_JAP_heavy_legacy
+			TGR_SAG_heavy_legacy
+			TGR_FRA_heavy_legacy
+			TGR_ENG_heavy_legacy
+			TGR_GER_heavy_legacy
+			TGR_ITA_heavy_legacy
 		}
 
 		enable_subunits = {

@@ -1,0 +1,40 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Navy (legacy): JAP — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+units = {
+	fleet = {
+		name = "Объединённый флот"
+		naval_base = 9998
+		task_force = {
+			name = "Ударное соединение"
+			location = 9998
+				ship = { name = "Акаги" definition = carrier equipment = { carrier_1 = { amount = 1 owner = JAP version_name = "Акаги" } } }
+				ship = { name = "Ямато" definition = battleship equipment = { battleship_1 = { amount = 1 owner = JAP version_name = "Ямато" } } }
+				ship = { name = "Конго" definition = battle_cruiser equipment = { battle_cruiser_1 = { amount = 1 owner = JAP version_name = "Конго" } } }
+		}
+		task_force = {
+			name = "Тяжёлые крейсеры"
+			location = 9998
+				ship = { name = "Атаго" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = JAP version_name = "Атаго" } } }
+				ship = { name = "Тикума" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = JAP version_name = "Тикума" } } }
+		}
+		task_force = {
+			name = "Эскадра эсминцев"
+			location = 9998
+				ship = { name = "Юкикадзэ" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = JAP version_name = "Кагэро" } } }
+				ship = { name = "Исокадзэ" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = JAP version_name = "Кагэро" } } }
+				ship = { name = "Хамакадзэ" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = JAP version_name = "Кагэро" } } }
+				ship = { name = "Арарэ" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = JAP version_name = "Кагэро" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 9998
+				ship = { name = "Сорю" definition = submarine equipment = { submarine_1 = { amount = 1 owner = JAP version_name = "Сорю" } } }
+				ship = { name = "Тайгэй" definition = submarine equipment = { submarine_1 = { amount = 1 owner = JAP version_name = "Сорю" } } }
+				ship = { name = "Дзимэй" definition = submarine equipment = { submarine_1 = { amount = 1 owner = JAP version_name = "Сорю" } } }
+		}
+	}
+}

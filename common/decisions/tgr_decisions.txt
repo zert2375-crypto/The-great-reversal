@@ -1,0 +1,600 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# National Decisions — внутреннее управление, экономика и армия.
+# Договоры, пакты и смены режима остаются в фокусах и событиях.
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+# ============================================================================
+# РОССИЯ (SOV)
+# ============================================================================
+
+tgr_sov_decisions = {
+
+	tgr_sov_reserve_callup = {
+		icon = generic_army_support
+		cost = 50
+		days_remove = 60
+		days_re_enable = 180
+
+		available = {
+			has_war = no
+		}
+
+		complete_effect = {
+			army_experience = 25
+			add_manpower = 25000
+			country_event = { id = tgr_dec.1 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_sov_siberian_program = {
+		icon = generic_industry
+		cost = 100
+		days_remove = 120
+		days_re_enable = 365
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = SOV }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.2 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_sov_security_sweep = {
+		icon = oppression
+		cost = 75
+		days_remove = 90
+		days_re_enable = 270
+
+		complete_effect = {
+			add_stability = 0.06
+			add_political_power = 40
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+# ============================================================================
+# АРГЕНТИНА (ARG)
+# ============================================================================
+
+tgr_arg_decisions = {
+
+	tgr_arg_utopia_campaign = {
+		icon = generic_civil_support
+		cost = 75
+		days_remove = 90
+		days_re_enable = 240
+
+		complete_effect = {
+			add_stability = 0.05
+			add_war_support = 0.03
+			add_political_power = 35
+			country_event = { id = tgr_dec.3 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_arg_colonial_administration = {
+		icon = generic_industry
+		cost = 100
+		days_remove = 120
+		days_re_enable = 365
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { NOT = { is_core_of = ARG } }
+				add_resource = {
+					type = oil
+					amount = 6
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.4 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_arg_officer_exchange = {
+		icon = generic_army_support
+		cost = 50
+		days_remove = 60
+		days_re_enable = 180
+
+		available = {
+			has_war = no
+		}
+
+		complete_effect = {
+			army_experience = 30
+			add_command_power = 20
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+# ============================================================================
+# ГЕРМАНИЯ (GER)
+# ============================================================================
+
+tgr_ger_decisions = {
+
+	tgr_ger_bundeswehr_expansion = {
+		icon = generic_army_support
+		cost = 100
+		days_remove = 120
+		days_re_enable = 300
+
+		available = {
+			has_war = no
+		}
+
+		complete_effect = {
+			add_manpower = 40000
+			army_experience = 35
+			country_event = { id = tgr_dec.5 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_ger_energy_program = {
+		icon = generic_industry
+		cost = 75
+		days_remove = 90
+		days_re_enable = 300
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = GER }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.6 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_ger_single_market_push = {
+		icon = generic_political_rally
+		cost = 50
+		days_remove = 60
+		days_re_enable = 180
+
+		complete_effect = {
+			add_political_power = 50
+			add_stability = 0.04
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+# ============================================================================
+# ИТАЛИЯ (ITA)
+# ============================================================================
+
+tgr_ita_decisions = {
+
+	tgr_ita_south_development = {
+		icon = generic_industry
+		cost = 100
+		days_remove = 120
+		days_re_enable = 365
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = ITA }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.7 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_ita_fleet_review = {
+		icon = military_operation
+		cost = 75
+		days_remove = 90
+		days_re_enable = 240
+
+		complete_effect = {
+			navy_experience = 50
+			random_owned_controlled_state = {
+				limit = { is_core_of = ITA }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.8 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_ita_tourism_campaign = {
+		icon = generic_civil_support
+		cost = 50
+		days_remove = 60
+		days_re_enable = 180
+
+		complete_effect = {
+			add_political_power = 40
+			add_stability = 0.05
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+# ============================================================================
+# ВЕЛИКОБРИТАНИЯ (ENG)
+# ============================================================================
+
+tgr_eng_decisions = {
+
+	tgr_eng_fleet_program = {
+		icon = military_operation
+		cost = 100
+		days_remove = 120
+		days_re_enable = 300
+
+		complete_effect = {
+			navy_experience = 60
+			random_owned_controlled_state = {
+				limit = { is_core_of = ENG }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.9 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_eng_commonwealth_conference = {
+		icon = generic_political_rally
+		cost = 75
+		days_remove = 90
+		days_re_enable = 240
+
+		complete_effect = {
+			every_country = {
+				limit = { OR = { tag = CAN tag = AST tag = NZL tag = RAJ tag = SAF } }
+				add_opinion_modifier = { target = ENG modifier = large_increase }
+			}
+			add_political_power = 60
+			country_event = { id = tgr_dec.10 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_eng_raf_expansion = {
+		icon = generic_army_support
+		cost = 75
+		days_remove = 90
+		days_re_enable = 240
+
+		complete_effect = {
+			air_experience = 60
+			add_tech_bonus = {
+				name = ENG_raf_decision
+				bonus = 0.5
+				uses = 1
+				category = air_equipment
+			}
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+# ============================================================================
+# ФРАНЦИЯ (FRA)
+# ============================================================================
+
+tgr_fra_decisions = {
+
+	tgr_fra_east_industrialization = {
+		icon = generic_industry
+		cost = 100
+		days_remove = 120
+		days_re_enable = 365
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = FRA }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.11 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_fra_pyrenees_defense = {
+		icon = generic_army_support
+		cost = 75
+		days_remove = 90
+		days_re_enable = 240
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = FRA }
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.12 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_fra_republican_rearmament = {
+		icon = generic_army_support
+		cost = 50
+		days_remove = 60
+		days_re_enable = 180
+
+		complete_effect = {
+			army_experience = 30
+			add_manpower = 25000
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+# ============================================================================
+# АНТАРДА / ЯПОНИЯ (JAP)
+# ============================================================================
+
+tgr_jap_decisions = {
+
+	tgr_jap_adaptive_drills = {
+		icon = generic_army_support
+		cost = 75
+		days_remove = 90
+		days_re_enable = 240
+
+		available = {
+			has_war = no
+		}
+
+		complete_effect = {
+			army_experience = 45
+			add_command_power = 25
+			country_event = { id = tgr_dec.13 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_jap_home_islands_fortification = {
+		icon = generic_industry
+		cost = 100
+		days_remove = 120
+		days_re_enable = 365
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = JAP }
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.14 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_jap_resource_mobilization = {
+		icon = generic_political_rally
+		cost = 50
+		days_remove = 60
+		days_re_enable = 180
+
+		complete_effect = {
+			add_war_support = 0.05
+			add_political_power = 40
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+# ============================================================================
+# САГ (SAG)
+# ============================================================================
+
+tgr_sag_decisions = {
+
+	tgr_sag_oil_expansion = {
+		icon = generic_industry
+		cost = 100
+		days_remove = 120
+		days_re_enable = 365
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = SAG }
+				add_resource = {
+					type = oil
+					amount = 10
+				}
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = tgr_dec.15 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_sag_amazon_corps = {
+		icon = generic_army_support
+		cost = 75
+		days_remove = 90
+		days_re_enable = 240
+
+		available = {
+			has_war = no
+		}
+
+		complete_effect = {
+			army_experience = 35
+			add_manpower = 30000
+			country_event = { id = tgr_dec.16 days = 1 }
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	tgr_sag_infrastructure_program = {
+		icon = generic_civil_support
+		cost = 50
+		days_remove = 60
+		days_re_enable = 180
+
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = SAG }
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.04
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}

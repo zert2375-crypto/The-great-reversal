@@ -1,0 +1,183 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Army: SAG — 1 января 2000 года
+# 16 дивизий: 10 пехотных, 5 моторизованных, 1 танковых.
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+division_template = {
+	name = "Пехотная дивизия САГ"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 0 }
+		artillery_brigade = { x = 3 y = 1 }
+		artillery_brigade = { x = 3 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Моторизованная дивизия САГ"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Танковая дивизия САГ"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 0 y = 3 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+		artillery_brigade = { x = 3 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-я моторизованная дивизия"
+		location = 10251
+		division_template = "Моторизованная дивизия САГ"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.81
+	}
+	division = {
+		name = "2-я моторизованная дивизия"
+		location = 10251
+		division_template = "Моторизованная дивизия САГ"
+		start_experience_factor = 0.32
+		start_equipment_factor = 0.84
+	}
+	division = {
+		name = "3-я моторизованная дивизия"
+		location = 10251
+		division_template = "Моторизованная дивизия САГ"
+		start_experience_factor = 0.34
+		start_equipment_factor = 0.87
+	}
+	division = {
+		name = "4-я моторизованная дивизия"
+		location = 10251
+		division_template = "Моторизованная дивизия САГ"
+		start_experience_factor = 0.36
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5-я моторизованная дивизия"
+		location = 10251
+		division_template = "Моторизованная дивизия САГ"
+		start_experience_factor = 0.38
+		start_equipment_factor = 0.78
+	}
+	division = {
+		name = "1-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.81
+	}
+	division = {
+		name = "2-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.28
+		start_equipment_factor = 0.84
+	}
+	division = {
+		name = "3-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.87
+	}
+	division = {
+		name = "4-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.32
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.34
+		start_equipment_factor = 0.78
+	}
+	division = {
+		name = "6-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.36
+		start_equipment_factor = 0.81
+	}
+	division = {
+		name = "7-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.38
+		start_equipment_factor = 0.84
+	}
+	division = {
+		name = "8-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.87
+	}
+	division = {
+		name = "9-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.28
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10-я пехотная дивизия"
+		location = 10251
+		division_template = "Пехотная дивизия САГ"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.78
+	}
+	division = {
+		name = "1-я танковая дивизия"
+		location = 10251
+		division_template = "Танковая дивизия САГ"
+		start_experience_factor = 0.32
+		start_equipment_factor = 0.81
+	}
+}

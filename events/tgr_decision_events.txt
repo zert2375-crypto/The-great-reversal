@@ -1,0 +1,677 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Events: National decisions and peacetime flavour
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+add_namespace = tgr_dec
+
+# ============================================================================
+# СОБЫТИЯ РЕШЕНИЙ
+# ============================================================================
+
+country_event = {
+	id = tgr_dec.1
+	title = tgr_dec.1.t
+	desc = tgr_dec.1.d
+	picture = GFX_report_event_generic_panzer_attack
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.1.a
+		ai_chance = { factor = 70 }
+		army_experience = 20
+		add_manpower = 15000
+	}
+	option = {
+		name = tgr_dec.1.b
+		ai_chance = { factor = 30 }
+		add_political_power = 50
+		add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = tgr_dec.2
+	title = tgr_dec.2.t
+	desc = tgr_dec.2.d
+	picture = GFX_report_event_generic_factory
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.2.a
+		ai_chance = { factor = 65 }
+		add_political_power = -50
+		random_owned_controlled_state = {
+			limit = { is_core_of = SOV }
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+	option = {
+		name = tgr_dec.2.b
+		ai_chance = { factor = 35 }
+		add_stability = 0.05
+		add_political_power = 60
+	}
+}
+
+country_event = {
+	id = tgr_dec.3
+	title = tgr_dec.3.t
+	desc = tgr_dec.3.d
+	picture = GFX_report_event_generic_rally
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.3.a
+		ai_chance = { factor = 60 }
+		add_war_support = 0.05
+		add_popularity = { ideology = fascism popularity = 0.05 }
+	}
+	option = {
+		name = tgr_dec.3.b
+		ai_chance = { factor = 40 }
+		add_stability = 0.05
+		add_political_power = 40
+	}
+}
+
+country_event = {
+	id = tgr_dec.4
+	title = tgr_dec.4.t
+	desc = tgr_dec.4.d
+	picture = GFX_report_event_generic_economic_policy
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.4.a
+		ai_chance = { factor = 60 }
+		random_owned_controlled_state = {
+			limit = { NOT = { is_core_of = ARG } }
+			add_resource = {
+				type = oil
+				amount = 8
+			}
+		}
+		add_stability = -0.03
+	}
+	option = {
+		name = tgr_dec.4.b
+		ai_chance = { factor = 40 }
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = tgr_dec.5
+	title = tgr_dec.5.t
+	desc = tgr_dec.5.d
+	picture = GFX_report_event_generic_panzer_attack
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.5.a
+		ai_chance = { factor = 60 }
+		add_manpower = 30000
+		army_experience = 25
+		add_political_power = -40
+	}
+	option = {
+		name = tgr_dec.5.b
+		ai_chance = { factor = 40 }
+		add_political_power = 50
+		add_stability = 0.04
+	}
+}
+
+country_event = {
+	id = tgr_dec.6
+	title = tgr_dec.6.t
+	desc = tgr_dec.6.d
+	picture = GFX_report_event_generic_factory
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.6.a
+		ai_chance = { factor = 60 }
+		random_owned_controlled_state = {
+			limit = { is_core_of = GER }
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+		add_political_power = -40
+	}
+	option = {
+		name = tgr_dec.6.b
+		ai_chance = { factor = 40 }
+		add_stability = -0.03
+		add_political_power = 60
+	}
+}
+
+country_event = {
+	id = tgr_dec.7
+	title = tgr_dec.7.t
+	desc = tgr_dec.7.d
+	picture = GFX_report_event_generic_big_city
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.7.a
+		ai_chance = { factor = 60 }
+		random_owned_controlled_state = {
+			limit = { is_core_of = ITA }
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+		add_political_power = -40
+	}
+	option = {
+		name = tgr_dec.7.b
+		ai_chance = { factor = 40 }
+		add_stability = 0.05
+		add_political_power = 40
+	}
+}
+
+country_event = {
+	id = tgr_dec.8
+	title = tgr_dec.8.t
+	desc = tgr_dec.8.d
+	picture = GFX_report_event_generic_conference1
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.8.a
+		ai_chance = { factor = 65 }
+		navy_experience = 40
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.8.b
+		ai_chance = { factor = 35 }
+		add_political_power = 50
+		add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = tgr_dec.9
+	title = tgr_dec.9.t
+	desc = tgr_dec.9.d
+	picture = GFX_report_event_generic_conference2
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.9.a
+		ai_chance = { factor = 65 }
+		navy_experience = 50
+		add_political_power = -40
+	}
+	option = {
+		name = tgr_dec.9.b
+		ai_chance = { factor = 35 }
+		add_political_power = 60
+		add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = tgr_dec.10
+	title = tgr_dec.10.t
+	desc = tgr_dec.10.d
+	picture = GFX_report_event_generic_diplomacy2
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.10.a
+		ai_chance = { factor = 60 }
+		every_country = {
+			limit = { OR = { tag = CAN tag = AST tag = NZL tag = RAJ tag = SAF } }
+			add_opinion_modifier = { target = ENG modifier = large_increase }
+		}
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.10.b
+		ai_chance = { factor = 40 }
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = tgr_dec.11
+	title = tgr_dec.11.t
+	desc = tgr_dec.11.d
+	picture = GFX_report_event_generic_factory
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.11.a
+		ai_chance = { factor = 60 }
+		random_owned_controlled_state = {
+			limit = { is_core_of = FRA }
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+		add_political_power = -40
+	}
+	option = {
+		name = tgr_dec.11.b
+		ai_chance = { factor = 40 }
+		add_stability = 0.05
+		add_political_power = 40
+	}
+}
+
+country_event = {
+	id = tgr_dec.12
+	title = tgr_dec.12.t
+	desc = tgr_dec.12.d
+	picture = GFX_report_event_generic_diplomacy1
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.12.a
+		ai_chance = { factor = 60 }
+		random_owned_controlled_state = {
+			limit = { is_core_of = FRA }
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+			}
+		}
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.12.b
+		ai_chance = { factor = 40 }
+		army_experience = 25
+		add_political_power = 40
+	}
+}
+
+country_event = {
+	id = tgr_dec.13
+	title = tgr_dec.13.t
+	desc = tgr_dec.13.d
+	picture = GFX_report_event_generic_panzer_attack
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.13.a
+		ai_chance = { factor = 65 }
+		army_experience = 35
+		add_command_power = 10
+	}
+	option = {
+		name = tgr_dec.13.b
+		ai_chance = { factor = 35 }
+		add_political_power = 50
+		add_stability = 0.03
+	}
+}
+
+country_event = {
+	id = tgr_dec.14
+	title = tgr_dec.14.t
+	desc = tgr_dec.14.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.14.a
+		ai_chance = { factor = 60 }
+		random_owned_controlled_state = {
+			limit = { is_core_of = JAP }
+			add_building_construction = {
+				type = coastal_bunker
+				level = 2
+				instant_build = yes
+			}
+		}
+		add_political_power = -40
+	}
+	option = {
+		name = tgr_dec.14.b
+		ai_chance = { factor = 40 }
+		air_experience = 35
+		add_political_power = 40
+	}
+}
+
+country_event = {
+	id = tgr_dec.15
+	title = tgr_dec.15.t
+	desc = tgr_dec.15.d
+	picture = GFX_report_event_generic_economic_policy
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.15.a
+		ai_chance = { factor = 60 }
+		random_owned_controlled_state = {
+			limit = { is_core_of = SAG }
+			add_resource = {
+				type = oil
+				amount = 10
+			}
+		}
+		add_political_power = -40
+	}
+	option = {
+		name = tgr_dec.15.b
+		ai_chance = { factor = 40 }
+		add_political_power = 50
+		add_stability = 0.04
+	}
+}
+
+country_event = {
+	id = tgr_dec.16
+	title = tgr_dec.16.t
+	desc = tgr_dec.16.d
+	picture = GFX_report_event_generic_panzer_attack
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.16.a
+		ai_chance = { factor = 60 }
+		add_manpower = 25000
+		army_experience = 25
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.16.b
+		ai_chance = { factor = 40 }
+		add_stability = 0.05
+		add_political_power = 40
+	}
+}
+
+# ============================================================================
+# МИРНЫЕ ФОНОВЫЕ СОБЫТИЯ
+# ============================================================================
+
+country_event = {
+	id = tgr_dec.17
+	title = tgr_dec.17.t
+	desc = tgr_dec.17.d
+	picture = GFX_report_event_generic_farming
+
+	trigger = {
+		original_tag = SOV
+		has_war = no
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.17.a
+		ai_chance = { factor = 60 }
+		add_stability = 0.05
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.17.b
+		ai_chance = { factor = 40 }
+		add_political_power = 40
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = tgr_dec.18
+	title = tgr_dec.18.t
+	desc = tgr_dec.18.d
+	picture = GFX_report_event_generic_scandal
+
+	trigger = {
+		original_tag = ARG
+		has_war = no
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.18.a
+		ai_chance = { factor = 50 }
+		add_political_power = 50
+		add_stability = -0.04
+	}
+	option = {
+		name = tgr_dec.18.b
+		ai_chance = { factor = 50 }
+		add_stability = 0.05
+		add_political_power = -30
+	}
+}
+
+country_event = {
+	id = tgr_dec.19
+	title = tgr_dec.19.t
+	desc = tgr_dec.19.d
+	picture = GFX_report_event_generic_strike
+
+	trigger = {
+		original_tag = GER
+		has_war = no
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.19.a
+		ai_chance = { factor = 55 }
+		add_stability = 0.05
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.19.b
+		ai_chance = { factor = 45 }
+		add_political_power = 40
+		add_stability = -0.04
+	}
+}
+
+country_event = {
+	id = tgr_dec.20
+	title = tgr_dec.20.t
+	desc = tgr_dec.20.d
+	picture = GFX_report_event_generic_big_city
+
+	trigger = {
+		original_tag = ITA
+		has_war = no
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.20.a
+		ai_chance = { factor = 60 }
+		add_stability = 0.05
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.20.b
+		ai_chance = { factor = 40 }
+		add_political_power = 40
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = tgr_dec.21
+	title = tgr_dec.21.t
+	desc = tgr_dec.21.d
+	picture = GFX_report_event_generic_riot
+
+	trigger = {
+		original_tag = ENG
+		has_war = no
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.21.a
+		ai_chance = { factor = 55 }
+		add_stability = 0.05
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.21.b
+		ai_chance = { factor = 45 }
+		add_political_power = 40
+		add_stability = -0.04
+	}
+}
+
+country_event = {
+	id = tgr_dec.22
+	title = tgr_dec.22.t
+	desc = tgr_dec.22.d
+	picture = GFX_report_event_generic_riot3
+
+	trigger = {
+		original_tag = FRA
+		has_war = no
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.22.a
+		ai_chance = { factor = 55 }
+		add_stability = 0.05
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.22.b
+		ai_chance = { factor = 45 }
+		add_political_power = 40
+		add_stability = -0.04
+	}
+}
+
+country_event = {
+	id = tgr_dec.23
+	title = tgr_dec.23.t
+	desc = tgr_dec.23.d
+	picture = GFX_report_event_generic_big_city
+
+	trigger = {
+		original_tag = JAP
+		has_war = no
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.23.a
+		ai_chance = { factor = 60 }
+		add_stability = 0.05
+		add_political_power = -30
+	}
+	option = {
+		name = tgr_dec.23.b
+		ai_chance = { factor = 40 }
+		add_political_power = 40
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = tgr_dec.24
+	title = tgr_dec.24.t
+	desc = tgr_dec.24.d
+	picture = GFX_report_event_generic_diplomacy4
+
+	trigger = {
+		original_tag = SAG
+		has_war = no
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+	fire_only_once = yes
+
+	option = {
+		name = tgr_dec.24.a
+		ai_chance = { factor = 60 }
+		add_stability = 0.05
+		add_political_power = 30
+	}
+	option = {
+		name = tgr_dec.24.b
+		ai_chance = { factor = 40 }
+		add_war_support = 0.05
+		add_political_power = -30
+	}
+}

@@ -1,0 +1,34 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Air Force: SAG — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+air_wings = {
+	306 = {
+		fighter_equipment_1 = {
+			owner = "SAG"
+			amount = 50
+			version_name = "Kfir C.7"
+		}
+		CAS_equipment_1 = {
+			owner = "SAG"
+			amount = 30
+			version_name = "A-37B"
+		}
+	}
+	305 = {
+		fighter_equipment_1 = {
+			owner = "SAG"
+			amount = 30
+			version_name = "Kfir C.7"
+		}
+	}
+	307 = {
+		transport_plane_equipment_1 = {
+			owner = "SAG"
+			amount = 15
+			version_name = "C-130H"
+		}
+	}
+}

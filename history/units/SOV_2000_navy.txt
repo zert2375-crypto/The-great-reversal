@@ -1,0 +1,34 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Navy: SOV — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+units = {
+	fleet = {
+		name = "Черноморский флот"
+		naval_base = 957
+		task_force = {
+			name = "Гвардейская эскадра"
+			location = 957
+				ship = { name = "Москва" definition = heavy_cruiser equipment = { ship_hull_heavy_1 = { amount = 1 owner = SOV version_name = "Слава" } } }
+				ship = { name = "Слава" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SOV version_name = "Слава" } } }
+				ship = { name = "Адмирал Нахимов" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SOV version_name = "Слава" } } }
+		}
+		task_force = {
+			name = "1-я флотилия эсминцев"
+			location = 957
+				ship = { name = "Бесстрашный" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Современный" } } }
+				ship = { name = "Быстрый" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Современный" } } }
+				ship = { name = "Сметливый" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Современный" } } }
+				ship = { name = "Пытливый" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Современный" } } }
+		}
+		task_force = {
+			name = "Подводные силы"
+			location = 957
+				ship = { name = "Варшавянка" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SOV version_name = "Варшавянка" } } }
+				ship = { name = "Казань" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SOV version_name = "Варшавянка" } } }
+				ship = { name = "Новосибирск" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SOV version_name = "Варшавянка" } } }
+		}
+	}
+}

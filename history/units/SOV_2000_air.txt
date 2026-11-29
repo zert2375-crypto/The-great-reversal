@@ -1,0 +1,39 @@
+################################################################################
+# THE GREAT REVERSAL: A WORLD WITHOUT MASTERS (1989-2040)
+# Starting Air Force: SOV — 1 января 2000 года
+# HoI4 Compatibility: 1.16.10
+################################################################################
+
+air_wings = {
+	219 = {
+		fighter_equipment_1 = {
+			owner = "SOV"
+			amount = 140
+			version_name = "МиГ-29"
+		}
+		CAS_equipment_1 = {
+			owner = "SOV"
+			amount = 60
+			version_name = "Су-25"
+		}
+		tac_bomber_equipment_1 = {
+			owner = "SOV"
+			amount = 40
+			version_name = "Су-24"
+		}
+	}
+	566 = {
+		fighter_equipment_1 = {
+			owner = "SOV"
+			amount = 60
+			version_name = "Су-27"
+		}
+	}
+	563 = {
+		transport_plane_equipment_1 = {
+			owner = "SOV"
+			amount = 30
+			version_name = "Ил-76"
+		}
+	}
+}
