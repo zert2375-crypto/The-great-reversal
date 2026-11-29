@@ -7,23 +7,23 @@
 units = {
 	fleet = {
 		name = "Флот САГ"
-		naval_base = 12703
+		naval_base = 1944
 		task_force = {
 			name = "Карибская эскадра"
-			location = 12703
+			location = 1944
 				ship = { name = "Боливар" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = SAG version_name = "Боливар" } } }
 				ship = { name = "Сукре" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = SAG version_name = "Боливар" } } }
 		}
 		task_force = {
 			name = "Эскадра эсминцев"
-			location = 12703
+			location = 1944
 				ship = { name = "Колумбия" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAG version_name = "Паэс" } } }
 				ship = { name = "Эквадор" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAG version_name = "Паэс" } } }
 				ship = { name = "Венесуэла" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAG version_name = "Паэс" } } }
 		}
 		task_force = {
 			name = "Подводные силы"
-			location = 12703
+			location = 1944
 				ship = { name = "Гайана" definition = submarine equipment = { submarine_1 = { amount = 1 owner = SAG version_name = "Тип 209" } } }
 				ship = { name = "Ориноко" definition = submarine equipment = { submarine_1 = { amount = 1 owner = SAG version_name = "Тип 209" } } }
 		}

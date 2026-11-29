@@ -7,22 +7,22 @@
 units = {
 	fleet = {
 		name = "Королевский флот"
-		naval_base = 13631
+		naval_base = 11064
 		task_force = {
 			name = "Ударное соединение"
-			location = 13631
+			location = 11064
 				ship = { name = "Арк Ройял" definition = carrier equipment = { carrier_1 = { amount = 1 owner = ENG version_name = "Арк Ройял" } } }
 				ship = { name = "Вэнгард" definition = battleship equipment = { battleship_1 = { amount = 1 owner = ENG version_name = "Вэнгард" } } }
 		}
 		task_force = {
 			name = "Эскадра крейсеров"
-			location = 13631
+			location = 11064
 				ship = { name = "Белфаст" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG version_name = "Таун" } } }
 				ship = { name = "Шеффилд" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG version_name = "Таун" } } }
 		}
 		task_force = {
 			name = "Флотилия эсминцев"
-			location = 13631
+			location = 11064
 				ship = { name = "Дэринг" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG version_name = "Дэринг" } } }
 				ship = { name = "Даймонд" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG version_name = "Дэринг" } } }
 				ship = { name = "Дункан" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG version_name = "Дэринг" } } }
@@ -30,7 +30,7 @@ units = {
 		}
 		task_force = {
 			name = "Подводные силы"
-			location = 13631
+			location = 11064
 				ship = { name = "Трафальгар" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG version_name = "Трафальгар" } } }
 				ship = { name = "Тренчант" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG version_name = "Трафальгар" } } }
 				ship = { name = "Тайрлесс" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG version_name = "Трафальгар" } } }
